@@ -5,6 +5,7 @@ En este aparatado conocerá nuestro proceso construcción así como la documenta
 ## Agradecimiento especiales a :
 
 * Profesor Carlos Alberto Pelaez
+* Profesor Andres Fernando Solano Alegria
 * Profesor Juan Jose Cardona
 
 ![:D](https://media.giphy.com/media/l4KhKRcaYb43LVqq4/giphy.gif)
